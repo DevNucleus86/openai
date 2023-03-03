@@ -8,10 +8,5 @@ publish = false
 
 [dependencies]
 dotenvy = "0.15"
-
-[dependencies.openai]
-path = "../../"
-
-[dependencies.tokio]
-version = "1.24"
-features = ["full"]
+openai = { path = "../../" }
+tokio = { version = "1.24", features = ["full"] }
